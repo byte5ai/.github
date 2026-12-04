@@ -6,7 +6,7 @@
 
 While others talk about transformation, we build the tools that make it happen. Open-source, self-hosted AI for teams that want full control: your infrastructure, your data, no model lock-in.
 
-[**Website**](https://byte5.ai) · [**omadia**](https://github.com/byte5ai/omadia) · [**palaia**](https://github.com/byte5ai/palaia) · [**kemia**](https://kemia-one.vercel.app)
+[**Website**](https://byte5.ai) · [**idaria**](https://github.com/byte5ai/idaria) · [**palaia**](https://github.com/byte5ai/palaia) · [**kemia**](https://kemia-one.vercel.app)
 
 </div>
 
@@ -16,11 +16,11 @@ While others talk about transformation, we build the tools that make it happen. 
 
 Each one works on its own. Together they cover the OS your agents run on, the way you design them, and what they remember.
 
-### 🤖 omadia, the agentic OS
+### 🤖 idaria, the agentic OS
 
 A coordinated team of specialised AI agents on your own infrastructure. Privacy-first, plugin-driven, no model lock-in. Bring your own LLM key, own all your data, EU/GDPR-ready.
 
-[Repo](https://github.com/byte5ai/omadia) · [Website](https://omadia.ai) · [Plugin hub](https://hub.omadia.ai)
+[Repo](https://github.com/byte5ai/idaria) · [Website](https://idaria.ai) · [Plugin hub](https://hub.idaria.ai)
 
 ### 🎛️ kemia, the design system for agent teams
 
@@ -36,15 +36,15 @@ Shared, persistent memory across sessions, projects, and scopes. Local, crash-sa
 
 ---
 
-## omadia plugins
+## idaria plugins
 
-omadia is plugin-driven. Pick an LLM provider and a channel, or build your own and ship it through the [plugin hub](https://hub.omadia.ai).
+idaria is plugin-driven. Pick an LLM provider and a channel, or build your own and ship it through the [plugin hub](https://hub.idaria.ai).
 
-**LLM providers:** [anthropic](https://github.com/byte5ai/omadia-llm-anthropic) · [openai](https://github.com/byte5ai/omadia-llm-openai) · [mistral](https://github.com/byte5ai/omadia-llm-mistral) · [minimax](https://github.com/byte5ai/omadia-llm-minimax) · [ollama (local)](https://github.com/byte5ai/omadia-llm-ollama)
+**LLM providers:** [anthropic](https://github.com/byte5ai/idaria-llm-anthropic) · [openai](https://github.com/byte5ai/idaria-llm-openai) · [mistral](https://github.com/byte5ai/idaria-llm-mistral) · [minimax](https://github.com/byte5ai/idaria-llm-minimax) · [ollama (local)](https://github.com/byte5ai/idaria-llm-ollama)
 
-**Channels:** [discord](https://github.com/byte5ai/omadia-channel-discord) · [slack](https://github.com/byte5ai/omadia-channel-slack) · [whatsapp](https://github.com/byte5ai/omadia-channel-whatsapp)
+**Channels:** [discord](https://github.com/byte5ai/idaria-channel-discord) · [slack](https://github.com/byte5ai/idaria-channel-slack) · [whatsapp](https://github.com/byte5ai/idaria-channel-whatsapp)
 
-**Build your own:** [omadia-plugin-starter](https://github.com/byte5ai/omadia-plugin-starter)
+**Build your own:** [idaria-plugin-starter](https://github.com/byte5ai/idaria-plugin-starter)
 
 ---
 
